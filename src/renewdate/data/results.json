@@ -1,0 +1,86 @@
+{
+ "contracts": 198,
+ "companies": 175,
+ "score": {
+  "dated": {
+   "contracts": 97,
+   "right": 65,
+   "exact": 65,
+   "wrong_date": 15,
+   "called_open": 1,
+   "simple_right": 44,
+   "simple_wrong": 31,
+   "start_right": 81,
+   "with_start": 95,
+   "no_doubt": 67,
+   "no_doubt_right": 58
+  },
+  "open": {
+   "contracts": 27,
+   "right": 14,
+   "given_a_date": 1
+  },
+  "blank": {
+   "contracts": 65,
+   "given_a_date": 10,
+   "no_doubt": 4
+  },
+  "notice": {
+   "contracts": 36,
+   "right": 26,
+   "wrong": 2,
+   "simple_right": 20
+  },
+  "no_notice": {
+   "contracts": 160,
+   "given": 5,
+   "simple_given": 14
+  },
+  "both": {
+   "contracts": 29,
+   "right": 17,
+   "simple_right": 8,
+   "wrong_day": 2
+  },
+  "renewal": {
+   "contracts": 48,
+   "found": 38,
+   "right": 33,
+   "wrong": 0
+  },
+  "no_renewal": {
+   "contracts": 140,
+   "said_it_renews": 6
+  }
+ },
+ "ranges": {
+  "end": [
+   0.5714,
+   0.766
+  ],
+  "end_simple": [
+   0.3571,
+   0.5534
+  ],
+  "end_lead": [
+   0.1204,
+   0.3137
+  ],
+  "no_doubt": [
+   0.7778,
+   0.9444
+  ],
+  "notice": [
+   0.5676,
+   0.8667
+  ],
+  "notice_lead": [
+   0.0,
+   0.3514
+  ],
+  "both": [
+   0.4118,
+   0.7667
+  ]
+ }
+}

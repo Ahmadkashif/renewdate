@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//renewdate//EN
+BEGIN:VEVENT
+UID:062687a2dcf307ec9fec0431@renewdate
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270316
+SUMMARY:Last day to cancel: Copier lease
+DESCRIPTION:The contract says: "Thereafter\, this Agreement shall automati
+ cally renew for successive one (1) year terms unless either party gives w
+ ritten notice of non-renewal at least ninety (90) days before the end of 
+ the then-current term."\nThis is a reading aid\, not legal advice. Check 
+ each date against the quoted sentence.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Last day to cancel: Copier lease
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6b35ff08da1b51c84f26a2@renewdate
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:Term ends: Copier lease
+DESCRIPTION:The contract says: "2. Term. This Agreement shall commence on 
+ the Effective Date and continue for an initial term of three (3) years."\
+ nThis is a reading aid\, not legal advice. Check each date against the qu
+ oted sentence.
+END:VEVENT
+END:VCALENDAR
