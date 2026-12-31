@@ -1,0 +1,22 @@
+{
+ "made_up": true,
+ "today": "2026-12-31",
+ "contracts": [
+  {
+   "title": "Copier lease",
+   "text": "COPIER LEASE AGREEMENT\n\nThis Copier Lease Agreement is made as of June 15, 2024 (the \"Effective Date\") between Bramble Office Supply and Willow Street Dental.\n\n1. Equipment. Bramble will deliver two copiers and keep them in working order.\n\n2. Term. This Agreement shall commence on the Effective Date and continue for an initial term of three (3) years. Thereafter, this Agreement shall automatically renew for successive one (1) year terms unless either party gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.\n\n3. Payment. Invoices are due within thirty (30) days."
+  },
+  {
+   "title": "Cleaning contract",
+   "text": "CLEANING SERVICES CONTRACT\n\nThis Contract is entered into on March 1, 2025 by Fern Cleaning Co-op and the Harbour Library.\n\n1. Services. Fern will clean the building on weekday evenings.\n\n2. Term and renewal. The term of this Contract shall begin on March 1, 2025 and end on February 28, 2027. It shall be automatically extended for further periods of six (6) months unless one party notifies the other in writing not less than two (2) months prior to the expiration of the current period.\n\n3. Breach. If a breach is not cured within ten (10) days, the other party may end this Contract."
+  },
+  {
+   "title": "Booking software",
+   "text": "SOFTWARE SUBSCRIPTION\n\nEffective Date: January 20, 2026\n\n1. Access. Quillon Software grants Pinecone Travel access to the booking service.\n\n2. Term. The initial term of this Agreement is twelve (12) months from the Effective Date and will be automatically renewed for additional one-year terms, unless either party provides at least thirty (30) days written notice of its intention not to renew prior to the end of the term."
+  },
+  {
+   "title": "Courier agreement",
+   "text": "COURIER AGREEMENT\n\nThis Agreement is dated April 4, 2023 and made between Swift Heron Couriers and Alder Bakery.\n\n1. Deliveries. Swift Heron will collect parcels each weekday.\n\n2. Term. This Agreement shall take effect on the date above and shall remain in force until terminated by either party on fourteen (14) days written notice."
+  }
+ ]
+}
